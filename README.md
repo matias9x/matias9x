@@ -5,6 +5,10 @@
 - 🎓 Systems Development Technician from **ETEC**
 - 💻 Currently at **I3Solutions-tech**
 
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucasmatiasdev/)
+
 ---
 
 ## Tech Stack
